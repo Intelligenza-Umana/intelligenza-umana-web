@@ -4,7 +4,7 @@ import { Component, computed, DOCUMENT, effect, inject, OnInit, signal } from '@
 import { Meta, Title } from '@angular/platform-browser';
 import { type Language, siteCopy } from './site-copy';
 import { ContributionList, type ContributionIssue } from './contribution-list';
-import { ProjectTable } from './project-table';
+import { ProjectCatalog } from './project-catalog';
 
 registerLocaleData(italian);
 
@@ -33,6 +33,7 @@ interface GitHubIssue {
 }
 
 interface ProjectCard {
+  topics?: readonly string[];
   name: string;
   url: string;
   description: string | null;
@@ -163,7 +164,7 @@ const knownProjects = [
 
 @Component({
   selector: 'app-root',
-  imports: [ContributionList, ProjectTable],
+  imports: [ContributionList, ProjectCatalog],
   styleUrl: './app.css',
   templateUrl: './app.html',
 })
@@ -303,9 +304,9 @@ export class App implements OnInit {
       const repositories = (await response.json()) as GitHubRepository[];
       this.githubProjects.set(
         repositories
-          .filter((repository) => repository.name !== '.github')
           .map((repository) => ({
             name: repository.name,
+            topics: repository.topics ?? [],
             url: repository.html_url,
             description: repository.description,
             updatedAt: repository.pushed_at,
