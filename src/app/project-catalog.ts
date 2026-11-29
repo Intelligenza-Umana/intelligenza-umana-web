@@ -12,6 +12,8 @@ export interface CatalogRow extends ProjectRow {
 const categories: readonly Category[] = ['products', 'tools', 'labs', 'community', 'foundation', 'other'];
 const knownCategories: Readonly<Record<string, Category>> = {
   'iu-agent-assurance': 'products',
+  'iu-aegis': 'products',
+  'iu-signal': 'products',
   'iu-learning-ledger': 'tools',
   'iu-model-router': 'tools',
   'iu-project-lifecycle-skill': 'tools',
@@ -22,6 +24,19 @@ const knownCategories: Readonly<Record<string, Category>> = {
   'intelligenza-umana-web': 'foundation',
   '.github': 'community',
 };
+
+const brandedProductNames: Readonly<Record<string, string>> = {
+  'iu-agent-assurance': 'IU-ASSURANCE',
+  'iu-aegis': 'IU-AEGIS',
+  'iu-signal': 'IU-SIGNAL',
+};
+
+function productDisplayName(repositoryName: string): string {
+  const knownBrandName = brandedProductNames[repositoryName];
+  if (knownBrandName) return knownBrandName;
+  const productSlug = repositoryName.replace(/^iu-/i, '').replace(/[^a-z0-9]+/gi, '-');
+  return 'IU-' + productSlug.toUpperCase();
+}
 
 export function categoryOf(row: CatalogRow): Category {
   const matches = categories.filter((category) =>
@@ -142,7 +157,11 @@ export class ProjectCatalog {
     const selection = this.selection();
     return this.rows()
       .filter((row) => selection === 'all' || categoryOf(row) === selection)
-      .map((row) => row.name === 'iu-agent-assurance' ? { ...row, displayName: 'IU ASSURANCE' } : row);
+      .map((row) =>
+        categoryOf(row) === 'products'
+          ? { ...row, displayName: productDisplayName(row.name) }
+          : row,
+      );
   });
   readonly hasAssurance = computed(() => this.filteredRows().some((row) => row.name === 'iu-agent-assurance'));
   readonly tableLabels = computed(() => ({ ...this.labels(), caption: this.copy()[this.selection()] }));

@@ -1,4 +1,10 @@
-# Handoff — 2026-11-26
+# Handoff — 2026-11-29
+
+## IU Products display convention
+
+The Projects catalog displays products with an uppercase branded name such as `IU-SIGNAL`, independently of the lowercase GitHub slug. Current labels: `iu-signal` → `IU-SIGNAL`, `iu-aegis` → `IU-AEGIS`, and `iu-agent-assurance` → `IU-ASSURANCE`. Repository names and links remain unchanged. New products use the `IU-<NAME>` uppercase convention. Implemented in `src/app/project-catalog.ts`; documented in `AGENTS.md` and `README.md`.
+
+# Previous handoff — 2026-11-26
 
 Branch `docs/narrative-home-design` contains the narrative homepage, live GitHub organization catalog and responsive layout refinements. The mobile header uses a four-item compact navigation grid; the hero stacks logo, purpose and actions. Existing logo and ivory/charcoal palette remain.
 
