@@ -59,7 +59,7 @@ const words = {
     empty: 'No public repositories in this category in the current catalog.',
     count: 'Repositories shown:',
     explore: 'Explore the community',
-    early: 'IU ASSURANCE is an exploratory flagship project, not a released product.',
+    early: 'IU-ASSURANCE is an exploratory flagship project, not a released product.',
     descriptions: {
       all: 'Browse the full public catalog.',
       products: 'Flagship software products and platforms.',
@@ -82,7 +82,7 @@ const words = {
     empty: 'Nessun repository pubblico in questa categoria nel catalogo corrente.',
     count: 'Repository mostrati:',
     explore: 'Scopri la community',
-    early: 'IU ASSURANCE è un progetto di punta in fase esplorativa, non un prodotto rilasciato.',
+    early: 'IU-ASSURANCE è un progetto di punta in fase esplorativa, non un prodotto rilasciato.',
     descriptions: {
       all: 'Consulta tutto il catalogo pubblico.',
       products: 'Prodotti software e piattaforme di punta.',
