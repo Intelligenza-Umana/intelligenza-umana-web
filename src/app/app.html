@@ -81,7 +81,7 @@
     }
     <div class="projects" [class.is-loading]="loading()" aria-live="polite">
       @if (projects().length > 0) {
-      <app-project-table
+      <app-project-catalog
         [rows]="projects()"
         [language]="language()"
         [labels]="{

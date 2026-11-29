@@ -3,7 +3,7 @@ export type Language = 'en' | 'it';
 const en = {
   title: 'Intelligenza Umana · Independent Engineering Lab',
   description:
-    'Intelligenza Umana is an independent engineering lab publishing open-source tools and skills for AI-assisted software development.',
+    'Intelligenza Umana is an independent engineering lab building open-source software, developer tools and applied research.',
   skip: 'Skip to content',
   backToTop: 'Back to top',
   home: 'Intelligenza Umana home',
@@ -22,7 +22,7 @@ const en = {
   ],
   engineeringStandard: 'Read the engineering standard',
   projectsIntro:
-    'Public repositories from the Intelligenza Umana organization. Each project has its own scope and maturity.',
+    'Explore the organization’s public repositories by category. Each project has its own scope and maturity.',
   projectsLoading: 'Checking the organization’s public repositories on GitHub…',
   projectsError:
     'GitHub could not be reached. Showing the known project list; it may not reflect recent changes.',
@@ -54,7 +54,7 @@ const en = {
   licenseDetails: 'Licensing details',
   navContribute: 'Contribute',
   navAbout: 'About',
-  openingTitle: 'Open-source tools and skills for AI-assisted software development.',
+  openingTitle: 'Open-source software, tools and research.',
   openingBody:
     'Projects follow an engineering standard: a person has to understand AI-assisted code before it is merged. Each project’s README states what has been verified.',
   openingProjects: 'Browse projects',
@@ -87,7 +87,7 @@ const en = {
 const it: typeof en = {
   title: 'Intelligenza Umana · Laboratorio indipendente di ingegneria',
   description:
-    'Intelligenza Umana è un laboratorio di ingegneria indipendente che pubblica strumenti e skill open source per lo sviluppo software assistito dall’IA.',
+    'Intelligenza Umana è un laboratorio di ingegneria indipendente che sviluppa software e strumenti open source e ricerca applicata.',
   skip: 'Vai al contenuto',
   backToTop: 'Torna in cima',
   home: 'Pagina iniziale di Intelligenza Umana',
@@ -109,7 +109,7 @@ const it: typeof en = {
   ],
   engineeringStandard: 'Leggi lo standard di ingegneria',
   projectsIntro:
-    'Repository pubblici dell’organizzazione Intelligenza Umana. Ogni progetto ha un proprio ambito e un diverso grado di maturità.',
+    'Esplora per categoria i repository pubblici dell’organizzazione. Ogni progetto ha un proprio ambito e grado di maturità.',
   projectsLoading: 'Caricamento dei repository pubblici dell’organizzazione da GitHub…',
   projectsError:
     'GitHub è irraggiungibile. Mostriamo l’elenco dei progetti noti, che potrebbe omettere modifiche recenti.',
@@ -141,7 +141,7 @@ const it: typeof en = {
   licenseDetails: 'Dettagli sulle licenze',
   navContribute: 'Contribuisci',
   navAbout: 'Chi siamo',
-  openingTitle: 'Strumenti e skill open source per lo sviluppo software assistito dall’IA.',
+  openingTitle: 'Software, strumenti e ricerca open source.',
   openingBody:
     'I progetti seguono uno standard di ingegneria: una persona deve comprendere il codice assistito dall’IA prima che venga integrato. Il README di ogni progetto indica che cosa è stato verificato.',
   openingProjects: 'Vedi i progetti',

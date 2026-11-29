@@ -4,6 +4,7 @@ import type { Language } from './site-copy';
 
 export interface ProjectRow {
   name: string;
+  displayName?: string;
   url: string;
   description: string | null;
   license: string | null;
@@ -40,7 +41,10 @@ export interface ProjectTableLabels {
         @for (row of rows(); track row.url) {
           <tr role="row">
             <td role="cell" class="name" [attr.data-label]="labels().repository">
-              <a [href]="row.url" target="_blank" rel="noopener noreferrer">{{ row.name }}<span class="visually-hidden"> {{ labels().newTab }}</span></a>
+              <a [href]="row.url" target="_blank" rel="noopener noreferrer">{{ row.displayName || row.name }}<span class="visually-hidden"> {{ labels().newTab }}</span></a>
+              @if (row.displayName && row.displayName !== row.name) {
+                <small class="repo-slug">{{ row.name }}</small>
+              }
             </td>
             <td role="cell" [attr.data-label]="labels().description">
               {{ row.description || labels().defaultDescription }}
@@ -65,6 +69,7 @@ export interface ProjectTableLabels {
       line-height: 1.5; overflow-wrap: anywhere; }
     .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
     .name { font-weight: 650; }
+    .repo-slug { display: block; font-weight: 400; font-size: .78rem; }
     .name a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .25em; }
     .name a:focus-visible { outline: 3px solid #9a5b36; outline-offset: 4px; }
     .meta { font: .82rem/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: nowrap; }
