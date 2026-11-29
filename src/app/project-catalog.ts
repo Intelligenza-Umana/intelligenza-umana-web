@@ -28,7 +28,7 @@ export function categoryOf(row: CatalogRow): Category {
     row.topics?.includes('iu-' + category),
   );
   if (matches.length > 1) return 'other';
-  return matches[0] ?? (Object.hasOwn(knownCategories, row.name) ? knownCategories[row.name] : 'other');
+  return matches[0] ?? (Object.prototype.hasOwnProperty.call(knownCategories, row.name) ? (knownCategories[row.name] ?? 'other') : 'other');
 }
 
 const words = {
@@ -140,7 +140,9 @@ export class ProjectCatalog {
   });
   readonly filteredRows = computed(() => {
     const selection = this.selection();
-    return this.rows().filter((row) => selection === 'all' || categoryOf(row) === selection);
+    return this.rows()
+      .filter((row) => selection === 'all' || categoryOf(row) === selection)
+      .map((row) => row.name === 'iu-agent-assurance' ? { ...row, displayName: 'IU ASSURANCE' } : row);
   });
   readonly hasAssurance = computed(() => this.filteredRows().some((row) => row.name === 'iu-agent-assurance'));
   readonly tableLabels = computed(() => ({ ...this.labels(), caption: this.copy()[this.selection()] }));
