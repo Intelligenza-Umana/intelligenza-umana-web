@@ -7,6 +7,10 @@ Sito pubblico ufficiale di Intelligenza Umana. Static Angular portal with projec
 ## Governance e fonti
 Repository madre autorevole per identità, principi, standard e registro: https://github.com/Intelligenza-Umana/intelligenza-umana. Prima di lavorare su contenuti, grafica o identità consulta `docs/GOVERNANCE.md`, `docs/SOURCE_OF_TRUTH.md`, `brand/BRAND_GUIDELINES.md`, `brand/ANTI_AI_SLOP.md` e `docs/ENGINEERING_STANDARD.md` della madre. Non duplicarle qui. Se la madre non è accessibile, segnala il blocco per ciò che ne dipende. Questa repository è autorevole solo per codice e architettura del sito.
 
+## Convenzioni di visualizzazione IU Products
+
+Nel catalogo del sito, i progetti nella categoria IU Products mostrano come nome principale il marchio del prodotto in maiuscolo con prefisso IU e trattino (per esempio `IU-SIGNAL`), indipendentemente dallo slug GitHub. Il link continua ad aprire il repository canonico; lo slug tecnico può comparire in forma secondaria. Mantieni una mappa esplicita quando il nome ufficiale differisce dallo slug. Per i nuovi prodotti usa `IU-<NOME>` in maiuscolo e non rinominare il repository per adeguare la presentazione.
+
 ## Convenzioni e comandi verificati
 - `npm install`; `npm start` (http://localhost:4200); `npm run build` (output `dist/intelligenza-umana-web/browser`). Angular 22, CSS semplice, font di sistema.
 - Asset di brand dall'identità approvata in `assets/brand/` della madre (Logo 02 ritirato); non modificare i master e non inventare colori o font definitivi. Avorio `#fdf8f0` e carbone `#131312` erano campionati dal vecchio monogramma e restano finché non si decide la palette del sito.
