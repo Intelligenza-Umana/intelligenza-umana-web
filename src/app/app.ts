@@ -214,7 +214,7 @@ export class App implements OnInit {
           content: this.language() === 'it' ? 'it_IT' : 'en_US',
         });
         this.meta.updateTag({ property: 'og:type', content: 'website' });
-        this.meta.updateTag({ property: 'og:url', content: origin + '/' });
+        this.meta.updateTag({ property: 'og:url', content: 'https://intelligenza-umana-web.vercel.app/' });
         this.meta.updateTag({
           property: 'og:image',
           content:

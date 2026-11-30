@@ -65,3 +65,7 @@ Open for the founder: review the English and Italian copy (including the Italian
 
 ## 2026-11-29 — Categorized public catalog (proposed)
 Added an accessible bilingual category selector with counts, filtered repository table, empty states and public community links. The existing GitHub fetch remains the data source, preserving topics and including the public `.github` repository; private repositories are not requested. A single category topic overrides the known-name bootstrap map, with conflicts and unknown names classified as Other. IU ASSURANCE uses its product display name and is explicitly exploratory in the Products view. Existing fallback snapshot remains nine entries; no changes to actual GitHub topics, repository visibility, Foundation governance or brand assets. Updated README and portal copy. Build and browser verification are pending; verify normal/empty/error data, category switching in both languages, narrow screens and keyboard navigation before merge. No production deployment initiated by this change.
+
+
+## 2026-11-30 — SEO foundation (proposed)
+Added robots.txt, a single canonical homepage sitemap, canonical link, stable Open Graph URL and Organization JSON-LD. Existing navigation uses fragments and language selection uses local storage; neither is a separate indexable URL. No prerendering or new dependencies. Build, preview HTTP checks and production deployment pending. After merge and deployment submit sitemap.xml in Search Console. No change to foundation registry status while unmerged.
