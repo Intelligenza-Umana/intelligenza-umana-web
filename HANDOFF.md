@@ -51,7 +51,7 @@ Verified: `npm run build` succeeds with no CSS budget warning (`app.css` was 8.2
 
 2026-11-28 minor review items fixed: removed unused topics/stars/language data and added "Early version" wording to the fallback Project Lifecycle Skill description; table now has explicit roles, an accessible name and a hidden "(opens in a new tab)" hint on links that open a new tab (also the Discord link); sections have accessible names; `#manifesto` and `#founder` remain as empty anchors (landing on the opening and About); method titles are labels, not slogans; the meta description, the issue intro and the marketplace link label were rewritten; README no longer mentions topics. The fallback list in `app.ts` was later replaced by a snapshot of the nine repositories in the live catalog on 2026-11-28 (repository names and GitHub descriptions as published, Italian translations written for this list); it appears only when GitHub cannot be reached and will age, so refresh it when the catalog changes. `iu-agent-assurance` and `iu-skill-validator` are now in it. The live catalog showed `intelligenza-umana-web` as "No licence declared" on GitHub while `LICENSING.md` describes the site's licensing: the founder should check whether a LICENSE file is missing from this repository.
 
-2026-11-28: added the founder's portfolio link (https://fabio-zagaria-portfolio.vercel.app/, supplied by the founder; responds 200) to the About block. It was previously listed as missing.
+2026-11-28: added the founder's portfolio link to the About block, supplied by the founder and verified to respond 200 at that time. It was previously listed as missing.
 
 2026-11-28: at the founder's request the sentence about looking for a role in an IT company was removed from the About block (English and Italian). It supersedes the 2026-11-26 note above that the founder text says he is seeking an opportunity; the About block now only says he founded the initiative and is an Italian junior developer.
 
@@ -69,3 +69,7 @@ Added an accessible bilingual category selector with counts, filtered repository
 
 ## 2026-11-30 — SEO foundation (proposed)
 Added robots.txt, a single canonical homepage sitemap, canonical link, stable Open Graph URL and Organization JSON-LD. Existing navigation uses fragments and language selection uses local storage; neither is a separate indexable URL. No prerendering or new dependencies. Build, preview HTTP checks and production deployment pending. After merge and deployment submit sitemap.xml in Search Console. No change to foundation registry status while unmerged.
+
+
+## 2026-11-30 — Portfolio link domain
+Updated the About link to the founder's portfolio at https://fabiozagaria.com/. The public website's own domain, Vercel configuration and DNS were not changed. No production deployment was initiated; build and browser verification remain pending.
