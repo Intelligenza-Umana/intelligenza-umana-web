@@ -1,4 +1,10 @@
-# Handoff — 2026-11-29
+# Handoff — 2026-12-01
+
+## Portfolio custom domain
+
+The About link to the founder's portfolio now uses `https://fabiozagaria.com/`. The prior `fabio-zagaria-portfolio.vercel.app` reference in `src/app/app.html` was replaced; historical plan and handoff entries are retained as records. No other site content changed. `npm run build` succeeds with Node 26.13.1; the system Node 22.17.0 is below Angular 22's required 22.22.3 minimum. No commit, push or deployment.
+
+# Previous handoff — 2026-11-29
 
 ## IU Products display convention
 
