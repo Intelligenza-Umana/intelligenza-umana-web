@@ -1,6 +1,6 @@
 # Licensing / Licenze
 
-Copyright © 2026 Fabio Zagaria — Intelligenza Umana.
+Copyright © 2027 Fabio Zagaria — Intelligenza Umana.
 
 ## Software
 Each repository's own license governs its software. Apache-2.0 is the preferred license for new projects; existing licenses, including MIT, remain unchanged. Public availability alone does not grant permission to reuse unlicensed code.
